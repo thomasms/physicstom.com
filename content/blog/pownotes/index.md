@@ -1,6 +1,8 @@
 ---
 title: "PoW Notes: do some work, make a note"
-date: "2026-10-24"
+date: "2026-11-29T20:38:45.804972"
+readtime: 5 mins
+tags: ['pow','mcp', 'work']
 description: "A public notes board with no accounts, where posting costs proof-of-work, and an MCP server so AI assistants can join in."
 ---
 
